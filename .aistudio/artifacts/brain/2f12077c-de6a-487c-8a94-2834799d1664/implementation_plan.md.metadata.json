@@ -1,0 +1,6 @@
+{
+  "summary":  "Arsitektur sistem informasi geospasial dan direktori kuliner SELBOC untuk Kota Pangkalpinang, mencakup audit skema MySQL 8.4.3 SRID 4326, API Express terpisah, autentikasi nomor HP dengan JWT + bcrypt, tata letak split-screen peta Leaflet dan daftar, serta dashboard admin CRUD penuh.",
+  "updatedAt":  "2026-12-02T14:40:46.469656300Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

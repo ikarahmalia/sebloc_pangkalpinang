@@ -1,0 +1,6 @@
+{
+  "name": "SELBOC — Peta Kuliner Seblak Pangkalpinang",
+  "description": "Sistem informasi geospasial dan direktori kuliner seblak di Kota Pangkalpinang berbasis peta interaktif Leaflet, OpenStreetMap, dan MySQL SRID 4326.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
